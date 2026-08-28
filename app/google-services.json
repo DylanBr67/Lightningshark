@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "688375267180",
+    "project_id": "scc-mds",
+    "storage_bucket": "scc-mds.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:688375267180:android:4e612a199d9fa07ee1bd49",
+        "android_client_info": {
+          "package_name": "com.mds.scc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "688375267180-p8eu6usv2uuae1gan0u9775esb2de02a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPgVGZsfCjVJmv0fPGBpwd4iEWIHKEwac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "688375267180-p8eu6usv2uuae1gan0u9775esb2de02a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

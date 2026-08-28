@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SCC</string>
+    <string name="sky_car_capital">Sky Car Capital</string>
+    <string name="rent_your_ride">Rent Your Ride</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="login">Login</string>
+    <string name="other_login_options">Other Login Options</string>
+    <string name="google_button">google button</string>
+    <string name="register_now">Register Now</string>
+    <string name="studentdts">Dylan Bradley - S1038350</string>
+    <string name="register_account">Register Account</string>
+    <string name="join_us_now">Join us now</string>
+    <string name="divide">-----------------------------------</string>
+    <string name="admin_console">Admin Console</string>
+    <string name="reset_all">Reset All</string>
+    <string name="back_to_login">Back to Login</string>
+</resources>
