@@ -1,2 +1,0 @@
-# Lightningshark
-All My codes
